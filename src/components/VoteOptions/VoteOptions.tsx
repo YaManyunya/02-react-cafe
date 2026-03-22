@@ -1,7 +1,7 @@
 import { type VoteType } from "../../types/votes";
 import css from "./VoteOptions.module.css";
 
-export interface VoteOptionsPropos {
+export interface VoteOptionsProps {
   onVote: (voteType: VoteType) => void;
   onReset: () => void;
   canReset: boolean;
@@ -11,7 +11,7 @@ export default function VoteOptions({
   onVote,
   onReset,
   canReset,
-}: VoteOptionsPropos) {
+}: VoteOptionsProps) {
   return (
     <div className={css.container}>
       <button className={css.button} onClick={() => onVote("good")}>

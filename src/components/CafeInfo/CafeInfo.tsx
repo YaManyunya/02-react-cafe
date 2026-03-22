@@ -1,6 +1,6 @@
 import css from "./CafeInfo.module.css";
 
-export default function CaféInfo() {
+export default function CafeInfo() {
   return (
     <div className={css.container}>
       <h1 className={css.title}>Sip Happens Café</h1>
